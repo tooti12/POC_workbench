@@ -1,0 +1,7 @@
+# Test dependencies for Posit Workbench Deployment System
+pytest>=7.4.0
+hypothesis>=6.82.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+requests>=2.31.0
+pyyaml>=6.0

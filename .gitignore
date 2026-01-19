@@ -1,0 +1,67 @@
+# Lesson deployment artifacts
+lesson-zips/
+lesson-deployments.csv
+.last-image
+.last-deployment
+.last-lesson
+.deployment-cache.json
+
+# License files (ignore .lic files but keep the folder)
+licenses/*.lic
+
+# Kiro IDE artifacts
+.kiro/
+
+# Docker build artifacts
+*.tar
+*.tar.gz
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+renv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test outputs
+htmlcov/
+.coverage
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Deployment outputs
+.last-deployment
+.last-image
+.last-lesson
+deployments.csv
+lesson-zips/
+
+# Temporary files
+*.tmp
+.DS_Store
