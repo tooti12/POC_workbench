@@ -104,7 +104,12 @@ Generate zip files from example folders:
 scripts\deploy.bat create-zips
 ```
 
-Automatically finds all `*_problem` and `*_solution` folders in the `examples/` directory and creates corresponding zip files in `lesson-zips/`.
+**How it works:**
+1. Drop any `.zip` files into the `examples/` folder (the script will extract them automatically)
+2. Or manually create folders directly in `examples/`
+3. Run the script - it extracts any zip files and then zips all folders into `lesson-zips/`
+
+The script dynamically discovers all folders in the `examples/` directory and creates corresponding zip files in `lesson-zips/`. Original zip files in `examples/` are removed after extraction.
 
 ## Deployment Caching
 
